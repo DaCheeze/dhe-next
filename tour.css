@@ -1,0 +1,144 @@
+/* The school and the home scene share the same paper, type, controls and camera. */
+#school{background:var(--ice);color:var(--ink);border-bottom:1px solid var(--rule);--focus:var(--brand-blue)}
+.campus{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,56fr);column-gap:4%;grid-template-rows:1fr auto auto 1fr;align-items:center;min-height:min(1000px,calc(100svh - var(--head)));padding-block:clamp(32px,5.6vh,76px)}
+.campus-intro{grid-area:2/1}
+#school .eyeline{color:var(--ink);gap:12px;letter-spacing:.07em;font-size:clamp(.8rem,1vw,.96rem);margin-bottom:clamp(18px,3vh,32px)}
+#school .eyeline:before{width:.72em;height:.72em;border-radius:50%;box-shadow:0 0 0 4px #ef602318;transform:none;margin:0}
+#school-title{font-size:clamp(4.2rem,7.6vw,8.6rem);letter-spacing:-.066em;line-height:.96;text-wrap:balance}
+#school-title:after{content:".";color:var(--brand-orange)}
+#tour-hint{margin:clamp(18px,3.4vh,36px) 0 0;font-size:clamp(1.12rem,1.45vw,1.48rem);line-height:1.43;letter-spacing:-.025em;max-width:24em;text-wrap:pretty}
+.tour{display:contents}
+.stage{grid-area:1/2/5/3;min-width:0;position:relative;user-select:none}
+.room-panel{grid-area:3/1;min-width:0;--focus:var(--brand-blue);--anchor:var(--link);--anchor-hover:var(--ink)}
+.model,.class-view{overflow:clip;overflow-anchor:none}
+.model{position:relative;width:100%;isolation:isolate;aspect-ratio:3/2;background:radial-gradient(ellipse,#daeaff 0%,transparent 71%)}
+.school-plan{position:absolute;inset:0;transform-origin:0 0;user-select:none}
+#school-model{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab;outline-offset:-4px;border-radius:12px}
+#school-model:active{cursor:grabbing}
+#school-model:focus:not(:focus-visible){outline:none}
+.gesture,.gesture span,#motion{display:flex;align-items:center;justify-content:center}
+.gesture{margin:12px auto 0;width:fit-content;border:1px solid #ffffffee;box-shadow:inset 0 -1px 0 #626e7825,0 4px 18px #242d3612;background:#ffffffa8;border-radius:30px;gap:12px;padding:3px 3px 3px 16px;white-space:nowrap}
+.gesture span{gap:9px;font-size:.94rem;letter-spacing:-.02em}
+.gesture span svg{width:24px;height:24px}
+#motion{width:44px;height:44px;border:1px solid var(--rule);background:white;border-radius:50%}
+#motion svg{width:17px;stroke-width:2.6}
+#motion:hover{color:var(--link);box-shadow:0 1px 5px #2c343d28}
+.overview .model{overflow:visible}
+.plan-frame{position:absolute;inset:0;overflow:clip}
+.overview .stage{padding-top:44px}
+.overview .gesture{margin-top:68px}
+.room{position:absolute;bottom:calc(100% - 1px);translate:-50% 0;display:flex;align-items:center;justify-content:center;min-height:44px;width:29%;max-width:165px;line-height:1.12;font-size:clamp(1rem,1.23vw,1.3rem);font-weight:500;letter-spacing:-.02em;border:1px solid #b7ccdf;background:#fff;border-radius:24px;box-shadow:0 3px 8px #223b5410;transition:opacity .15s .35s,background-color .2s,border-color .2s,color .2s}
+.room:nth-of-type(n+4){bottom:auto;top:calc(100% - 1px)}
+.room:is(:hover,:focus-visible){border-color:var(--brand-orange);background:var(--ink);color:white}
+.room:focus-visible{outline:2px solid var(--brand-orange);outline-offset:3px}
+#equipment-tip{position:absolute;pointer-events:none;background:white;color:var(--ink);font-weight:500;font-size:.94rem;line-height:1.35;padding:6px 12px;border-radius:30px;box-shadow:0 3px 12px #0a14294d;z-index:3}
+.inside .room{opacity:0;pointer-events:none;transition:opacity .1s}
+.inside .gesture,.overview #room-info{display:none}
+.tour-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:clamp(24px,4vh,42px)}
+#school .tour-actions .btn.primary{background:var(--ink);color:white;border:1px solid transparent;min-height:48px;padding:.8em 1.2em;font-size:clamp(.98rem,1.12vw,1.22rem);letter-spacing:-.025em;line-height:1.15}
+#school .tour-actions .btn.primary:hover{background:var(--button-hover)}
+#school #case-step:not([hidden])+#room-contact{background:transparent;border-color:#a1b9d1;color:var(--ink)}
+#school #case-step:not([hidden])+#room-contact:hover{background:#e3f0fb;border-color:#7096bb}
+#room-wait{position:absolute;inset:auto 5% 6%;text-align:center;background:#102747;color:white;border-radius:8px;padding:10px}
+#case-banner{display:flex;align-items:center;justify-content:space-between;font-size:.95rem;border-block:1px solid var(--rule);margin-bottom:12px}
+#case-exit{min-height:44px}
+#school.inside #school-title{font-size:clamp(3.25rem,5.6vw,6.2rem);margin-bottom:22px}
+.inside .model{border-radius:16px;box-shadow:0 18px 48px -22px #1b365c55}
+.inside .school-plan{transition:transform .74s cubic-bezier(.46,.02,.29,.98)}
+.inside .tour-actions{margin-top:20px}
+#room-count{margin-right:auto;font:500 .875rem/1.35 var(--mono);text-transform:uppercase;letter-spacing:.075em;color:var(--link)}
+#room-zoom{display:flex;align-items:center;justify-content:center;flex:none;border-radius:25px;width:44px;height:44px;border:1px solid #a1b9d1}
+#room-zoom:hover{background:#e3f0fb}
+#room-zoom{width:auto;gap:6px;padding:0 14px;background:#fff;white-space:nowrap}
+#room-zoom[aria-pressed=true] .plus{display:none}
+#room-name{font-size:clamp(1.7rem,2.4vw,2.7rem);line-height:1.08}
+#room-info{font-size:clamp(1rem,1.14vw,1.2rem);line-height:1.47}
+#room-example{margin:12px 0 18px;max-width:52ch}
+#room-services{list-style:none;border-top:1px solid var(--rule);padding:17px 0 0;margin:0;display:grid;gap:10px}
+#room-services li{position:relative;padding-left:23px}
+#room-services li:before{content:"";position:absolute;top:.34em;left:3px;width:6px;height:11px;border:solid var(--brand-orange);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.class-tools,#back-school{display:flex;align-items:center;gap:10px}
+.class-tools{margin-bottom:16px;justify-content:space-between}
+#back-school{white-space:nowrap;min-height:44px}
+#back-school .icon,#back-school:hover{color:var(--link)}
+#device-list{width:auto;min-width:0;max-width:60%;min-height:44px;margin:0;padding:9px 35px 9px 14px;color:var(--ink);border:1px solid #a1b9d1;border-radius:25px;font-size:1rem;font-weight:400;appearance:none;background:linear-gradient(45deg,transparent 48%,var(--ink) 50% 65%,transparent 67%) right 18px center / 7px 8px no-repeat,linear-gradient(-45deg,transparent 48%,var(--ink) 50% 65%,transparent 67%) right 12px center / 7px 8px no-repeat,white;cursor:pointer}
+.class-view{position:absolute;inset:0;overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .21s,visibility 0s .21s;background:#152942}
+/* Let the overhead camera reach the room before revealing its interior. */
+.inside.ready .class-view{visibility:visible;pointer-events:auto;opacity:1;transition:opacity .31s,visibility 0s}
+.class-photo,.class-photo img{width:100%;height:100%;display:block;user-select:none}
+.class-photo{position:relative;transform-origin:0 0;transition:transform .55s cubic-bezier(.23,.73,.22,1)}
+.inside #room-info{animation:class-info .2s ease-out}
+@keyframes class-info{from{opacity:.35;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.device{position:absolute;display:grid;place-items:center;transform:translate(-50%,-50%);touch-action:manipulation;outline:none}
+.device span{display:block;opacity:0;width:clamp(13px,1.15vw,18px);aspect-ratio:1;border-radius:50%;border:2px solid #fff;background:#313d4be0;box-shadow:0 1px 6px #10274480,0 0 0 4px #ffffff50;transition:opacity .18s,background-color .18s}
+.device.featured span{opacity:1}
+.device:is([aria-pressed=true],:focus-visible,:hover) span{opacity:1;background:#e4561b;box-shadow:0 1px 6px #14243a80,0 0 0 5px #ff9a5566}
+.device:focus-visible span{outline:3px solid #142e52;outline-offset:4px}
+.class-photo:has(.device[aria-pressed=true]) .device.featured:not([aria-pressed=true],:hover,:focus-visible) span{opacity:.5}
+.inside.ready .device{animation:locate .2s .28s both}
+@keyframes locate{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+.device:focus-visible,.device:hover{z-index:2}
+.class-view.closeup .device{visibility:hidden}
+
+.inside.direct :is(.class-view,.school-plan){transition:none}
+.inside.direct .device{animation:none}
+.inside:not(.ready) #room-zoom{display:none}
+#equipment-tip{max-width:calc(100% - 14px)}
+@media(min-width:981px){
+ .inside .stage{padding-bottom:64px}
+}
+@media(max-width:1100px){
+ #school .tour-actions .btn.primary{padding-inline:.9em}
+}
+@media(max-width:980px){
+ .campus{display:flex;flex-direction:column;align-items:stretch;max-width:680px;min-height:0;padding-block:32px 46px}
+ #school-title{font-size:clamp(3rem,8.4vw,4.6rem)}
+ #school .eyeline{margin-bottom:15px}
+ #tour-hint{margin:15px 0 32px;max-width:40em}
+ .inside .room-panel{margin-top:24px}
+ #school.inside #school-title{font-size:clamp(2.2rem,7vw,3.5rem);margin-bottom:14px}
+ .tour-actions{margin-top:22px}
+ .class-tools{margin-bottom:10px}
+ .stage{scroll-margin-top:10px}
+}
+@media(max-width:590px){
+ .campus{padding-block:24px 34px}
+ #school .eyeline{font-size:.78rem}
+ #school-title{font-size:clamp(2.2rem,10.1vw,3.5rem)}
+ #tour-hint{font-size:1rem;margin:12px 0 24px}
+ .overview .gesture{margin-top:60px}
+ .room{font-size:.875rem;width:30%;min-height:44px;padding-inline:2px}
+ .gesture span{font-size:.875rem}
+ .inside .room-panel{margin-top:18px}
+ .tour-actions{gap:8px}
+ #school .tour-actions .btn.primary{font-size:.94rem;padding-inline:.78em;flex:1 1 auto}
+ #back-school{font-size:.92rem;gap:4px}
+ #device-list{font-size:1rem;padding-left:10px;padding-right:28px;background-position:right 14px center,right 8px center}
+ .device span{width:13px;box-shadow:0 1px 5px #091a34ad,0 0 0 2px #ffffff50}
+ #case-banner{font-size:.88rem}
+}
+@media(max-width:380px){
+ #back-school svg{display:none}
+ #school .tour-actions .btn.primary{font-size:.94rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ .overview #school-model{view-transition-name:campus}
+}
+
+#device-list{margin-left:auto}
+@media(max-width:980px){
+ .overview .tour-actions{justify-content:center}
+}
+@media(max-width:1180px){
+ #room-zoom{width:44px;padding:0}
+ #room-zoom span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+@media(max-width:500px){
+ .class-tools{gap:7px}
+ .class-tools:has(#room-zoom:not([hidden])) #back-school svg{display:none}
+ #device-list{font-size:.94rem}
+}
+@media(max-width:355px){
+ .room{font-size:.875rem}
+ #back-school{font-size:.875rem}
+}

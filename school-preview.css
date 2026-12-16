@@ -1,0 +1,4 @@
+body.education .preview{background:radial-gradient(ellipse,#deedff,transparent 70%);box-shadow:none}
+.preview canvas{display:block;width:100%;height:auto;transition:transform .4s}
+.preview:is(:hover,:focus-visible) canvas{transform:translateY(-5px)}
+@media(prefers-reduced-motion:no-preference){.preview canvas{view-transition-name:campus}}

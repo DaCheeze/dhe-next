@@ -1,0 +1,83 @@
+/* Inner pages share the paper background and blue controls of the homepage. */
+:root{--button-fill:#313d4b;--button-hover:#1e293b;--brand-blue:#114c87;--ink:var(--button-fill);--navy:#102747;--text:var(--ink);--paper:#fff;--ice:#f6f9fc;--rule:#cbdbe9;--midnight:#0e2548;--link:#114c87;--copper:#114c87;--rust:var(--link);--light-link:#b9e0ff;--warm:#ff986d;--brand-orange:#ef6023;--signal:#ff8950;--anchor-hover:#91401c;--gutter:5vw}
+body{background:#fff;letter-spacing:-.012em}
+.support .outline,input:not([type=radio]),select,textarea{color:var(--ink)}
+header,header.expanded{color:var(--ink);background:#f6f9fcef;backdrop-filter:blur(18px) saturate(130%);box-shadow:0 1px 0 #0e254816;--focus:var(--brand-blue)}
+header a:hover,header .dropdown summary:hover,.tools .support:hover,header .dropdown:has([aria-current]) summary,header a[aria-current=location],header [aria-current=page]:not(.brand){color:var(--brand-blue)}
+header .dropdown>div,.expanded nav{background:#f6faff;color:var(--ink);border-color:var(--rule)}
+.dropdown div a:hover{background:#e3f0fb;color:var(--ink)}
+#hamburger i{background:currentColor}
+.headbtn,.btn.primary,header .tools .headbtn[aria-current=page]{color:white;background:var(--button-fill);box-shadow:none;border:1px solid transparent;letter-spacing:-.022em;font-weight:500}
+.headbtn:hover,.btn.primary:hover,header .tools .headbtn[aria-current=page]:hover{background:var(--button-hover);color:#fff}
+:is(.closeout,.request,.room-panel,.storylead,.assessment-shell>div>div,#lifecycle,.business .intro,.government .intro,.security .intro,.projects .intro) .btn.primary{background:white;color:var(--ink);border-color:white}
+:is(.closeout,.request,.room-panel,.storylead,.assessment-shell>div>div,#lifecycle,.business .intro,.government .intro,.security .intro,.projects .intro) .btn.primary:hover{background:#dceefd;color:var(--ink)}
+h1,h2,h3,h1 em,h2 em{font-family:inherit;font-style:normal;font-weight:500;letter-spacing:-.045em}
+h1,h1 em{letter-spacing:-.052em;line-height:.99}
+h3{letter-spacing:-.042em}
+.eyeline{letter-spacing:.04em;font-size:.875rem}
+.eyeline:before{height:12px;width:6px;border-radius:3px;background:#ef6023;transform:skewX(-18deg);margin-right:4px;box-shadow:5px 0 #ffa16c}
+body:is(.education,.managed-it,.procurement,.cloud,.about,.support) .intro,body .catalog{color:var(--ink);background:var(--ice);--anchor:var(--link);--anchor-hover:#91401c;--focus:#114c87;--accent:var(--brand-blue);--tab-line:var(--brand-blue)}
+body:is(.education,.managed-it,.procurement,.cloud,.about,.support) .intro em,body .catalog em,.welcome em{color:var(--ink)}
+:is(.managed-it,.procurement,.about,.education,.support) .intro .lede{color:var(--text)}
+body:is(.about,.managed-it,.procurement) .opener>.picture{position:relative;inset:auto;mask:none;width:100%;margin:0;object-position:65% 50%;height:clamp(360px,37vw,665px);border-radius:4px clamp(60px,11vw,180px) 4px clamp(60px,11vw,180px);box-shadow:0 22px 44px -22px #25303c50}
+body.about .opener{grid-template-columns:1.1fr 1fr}
+body.about .opener>.picture{border-radius:50% 50% 7px 7px / 55% 55% 7px 7px}
+/* The complete procurement kit stays in frame at its native 4:3 ratio. */
+body.procurement .opener>.picture{min-width:0;height:auto;object-fit:contain;object-position:center;border-radius:18% 8px 18% 8px}
+@media(min-width:761px){body.procurement .opener{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
+body.education .preview{border-radius:26px;background:white;box-shadow:0 1px 1px #202a3530,0 14px 32px #202a3519}
+body.education .preview i{background:#ef6023}
+.intro,.catalog{border-bottom:1px solid #0e254814}
+body.business .intro,body.government .intro{background:radial-gradient(ellipse at 82% 40%,#21517e,transparent 57%),#0e2548}
+body.security .intro{background:radial-gradient(ellipse at 77% 46%,#184575 0%,#0e2548 60%)}
+body.projects .intro{background:linear-gradient(#fff1 1px,transparent 1px),linear-gradient(90deg,#fff1 1px,transparent 1px),#164572;background-size:44px 44px}
+body.projects .intro em,.assessment-shell em,.storylead em,body.business .intro em,body.government .intro em{color:#c9e8ff}
+body.projects .intro em{color:#fff}
+body .closeout,.request{background:linear-gradient(115deg,#122f56,#114c87);color:white;--light-link:#fff;--anchor:white;--anchor-hover:#ffe7cd}
+.closeout p,.request p,.request .textlink{color:white}
+.assessment-shell{background:radial-gradient(ellipse at 20% 120%,#23537e,transparent 68%),#0e2548}
+body .catalog,body.support .intro{background:radial-gradient(ellipse at 96% 105%,#c8e6fe,transparent 53%),var(--ice)}
+.brand img,.picture{user-select:none}
+#assessment,#result{border:1px solid #fff9;box-shadow:inset 0 1px white,0 20px 60px #171e2721}
+.tabs button{border-radius:7px 7px 0 0}
+.panes a,.missionlink,button,.btn{transition:background-color .22s,color .22s,transform .22s,box-shadow .22s}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.btn:hover,.headbtn:hover{transform:translateY(-2px);box-shadow:0 7px 20px -7px #26354544}.btn:active{transform:scale(.98)}.missionlink:hover{transform:translateX(5px)}}
+@media(min-width:961px){.opener h1,.storylead h1,.assessment-shell h1{font-size:clamp(4rem,5.8vw,6.7rem)}.about .opener h1{font-size:clamp(3.6rem,5.35vw,6.4rem)}.support .opener h1,.catalog h1{font-size:clamp(4.5rem,7.2vw,8rem)}}
+@media(max-width:960px){nav>a,nav summary{border-color:#cbdbe9}.expanded nav{border-top:1px solid var(--rule)}.head{font-size:1rem}}
+@media(max-width:760px){body:is(.managed-it,.about,.procurement) .opener{grid-template-columns:100%}body:is(.managed-it,.about) .opener>.picture{height:clamp(220px,64vw,390px);border-radius:12px 72px 12px 72px}.intro h1{line-height:1.03}.opener .actions{row-gap:13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+.catalog,.support .intro{position:relative;isolation:isolate;overflow:hidden}
+.motif{width:clamp(250px,38vw,760px);height:auto;position:absolute;right:3%;top:50%;transform:translateY(-50%);z-index:-1;pointer-events:none;filter:drop-shadow(0 18px 19px #33435227)}
+.catalog .motif{right:0;width:clamp(220px,33vw,680px)}
+.support .opener .lede{max-width:min(50vw,54ch)}
+.support .opener .actions{max-width:57vw}
+@media(max-width:1050px){.support .intro .motif{width:34vw;right:2vw}.catalog .motif{right:0;width:30vw}}
+@media(max-width:800px){.motif{display:none}.support .opener .actions,.support .opener .lede{max-width:100%}}
+@media(prefers-reduced-motion:no-preference){.motif.ready{animation:lift .65s cubic-bezier(.2,.65,.3,1) both}@keyframes lift{from{opacity:0;transform:translateY(-44%) rotate(-7deg)}}}
+
+header .head{width:min(90%,1650px);font-weight:500}
+header .brand img{width:clamp(108px,9.8vw,160px)}
+header .tools{gap:15px}
+header #hamburger,.menu-top button{width:44px;height:44px;display:grid!important;gap:5px;place-content:center;border-radius:50%;border:1px solid var(--rule);background:white;box-shadow:0 3px 7px #0e254809}
+header #hamburger i{width:18px;height:1.5px;background:var(--ink)}
+header #hamburger:hover,.menu-top button:hover{background:#e3f0fb}
+html:has(#directory[open]){overflow:hidden}
+#directory{position:fixed;inset:18px 18px auto auto;margin:0;width:min(650px,calc(100vw - 36px));max-height:calc(100dvh - 36px);border-radius:24px;border:1px solid white;background:#f6fafffa;box-shadow:0 30px 75px #11182033;padding:26px 32px 36px;color:var(--ink);overscroll-behavior:contain}
+#directory::backdrop{background:#151e275c;backdrop-filter:blur(7px)}
+.menu-top{display:flex;align-items:center;justify-content:space-between;font-size:1.5rem;letter-spacing:-.05em;margin-bottom:20px}
+#menu-links{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+#menu-links b{display:block;text-transform:uppercase;font:500 14px var(--mono);letter-spacing:.055em;border-top:1px solid var(--rule);padding:16px 0 10px;color:var(--text)}
+#menu-links a{display:flex;align-items:center;min-height:42px;font-size:1.125rem;letter-spacing:-.025em}
+#menu-links a:is(:hover,[aria-current]){color:var(--brand-blue);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1150px){header .head{width:94%;font-size:.9375rem}header nav,header .tools{gap:1.15vw}header .headbtn{padding-inline:14px}}
+@media(max-width:960px){header .head{width:90%}header .tools{gap:16px}}
+@media(max-width:590px){#directory{padding:18px 19px}#menu-links{grid-template-columns:1fr;gap:14px}}
+@media(max-width:360px){header .tools{gap:8px}header .brand img{width:90px}}
+
+select,#device-list{appearance:none;padding-right:36px;background-color:white;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10'%3E%3Cpath d='M2 2l6 6 6-6' stroke='%23102747' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+@media(forced-colors:active){select,#device-list{appearance:auto;background-image:none}}
+
+.motif{aspect-ratio:680/562;filter:none}
+.catalog .motif{right:2%}

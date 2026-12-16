@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive school tour | DHE Computer Systems</title><meta name="description" content="Explore six school spaces and select equipment to see how DHE can deploy, support and maintain it.">
+<meta name="theme-color" content="#f6f9fc"><link rel="icon" href="assets/dhe-icon.png"><link rel="stylesheet" href="style.css?v=15"><link rel="stylesheet" href="tour.css?v=19">
+<script defer src="app.js?v=15"></script><script defer src="scenes.js?v=19"></script><script defer src="relay.js?v=19"></script><script defer src="school-model.js?v=19"></script><script defer src="tour.js?v=19"></script><link rel="stylesheet" href="next.css?v=13"></head>
+<body class="school"><svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.5 2.5a14 14 0 0 0 6 6L16 14l5 2v3c0 1.4-1 2.2-2.5 2C10 20 4 14 3 5.5 2.8 4 3.6 3 5 3Z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M3 6l2-3h14l2 3v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6ZM3 6h18M8 10a4 4 0 0 0 8 0"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="headset" viewBox="0 0 24 24"><path d="M3 15v-3a9 9 0 1 1 18 0v5a4 4 0 0 1-4 4h-4"/><rect x="3" y="11" width="4.5" height="7" rx="1.5"/><rect x="16.5" y="11" width="4.5" height="7" rx="1.5"/></symbol>
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M7.5 3v4m9-4v4M3 10h18m-13 5h2m4 0h2"/></symbol>
+  <symbol id="mountain" viewBox="0 0 36 22"><path d="M1 20 13 2l5.3 8L23 4l12 16H1Zm10 0 7.3-10M9 8l4 3 3-4"/></symbol>
+  <symbol id="monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10M6 10h3l2-4 2 8 2-4h3"/></symbol>
+  <symbol id="secure" viewBox="0 0 24 24"><path d="M12 2 3.5 5v6C3.5 17 9 21 12 22c3-1 8.5-5 8.5-11V5Z"/><path d="m8 12 2.6 2.5L16 9"/></symbol>
+  <symbol id="backup" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7M12 7v5l3 2"/></symbol>
+  <symbol id="cloud" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-1-9.9 7 7 0 0 1 13.6.9 4.5 4.5 0 0 1-.1 9z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+</svg><a class="skip" href="#main">Skip to content</a><header><div class="wrap head"><a href="index.html" class="brand" aria-label="DHE Computer Systems home"><img src="assets/dhe-logo.webp" width="400" height="88" alt="DHE"></a>
+<nav id="nav" aria-label="Main navigation"><details class="dropdown"><summary>Services<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="managed-it.html">Managed IT</a><a href="security.html">Cybersecurity & recovery</a><a href="cloud.html">Cloud & AI</a><a href="projects.html">IT projects</a></div></details><a href="procurement.html">Procurement</a><details class="dropdown"><summary>Industries<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="business.html">Business</a><a aria-current="location" href="education.html">Education</a><a href="government.html">Government</a></div></details>
+<details class="dropdown"><summary>Resources<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary><div><a href="assessment.html">IT assessment</a><a href="partners.html">Manufacturers & contracts</a><a href="stories.html">Customer stories</a></div></details><a href="about.html">About</a><a class="mobile" href="contact.html">Contact sales</a></nav>
+<div class="tools"><a href="support.html" class="support"><svg class="icon" aria-hidden="true"><use href="#headset"/></svg>Support</a><a class="btn headbtn" href="contact.html">Talk to DHE</a><button aria-label="Open menu" id="hamburger" aria-expanded="false" aria-controls="directory" aria-haspopup="dialog"><i></i><i></i></button></div></div></header><dialog id="directory" aria-label="All pages"><div class="menu-top"><span>Explore DHE</span><button aria-label="Close menu"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div><div id="menu-links"></div></dialog>
+<main id="main"><section id="school" class="overview" aria-labelledby="school-title">
+  <div class="wrap campus">
+    <div class="campus-intro">
+      <p class="eyeline">K&ndash;12 &nbsp;/&nbsp; Interactive tour</p>
+      <h1 id="school-title" tabindex="-1">Explore the school</h1>
+      <p id="tour-hint">Select a room, then choose a device to see how DHE supports it during the school day.</p>
+    </div>
+    <div class="tour">
+      <div class="stage">
+        <div class="class-tools" hidden>
+          <button id="back-school">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 21h20M4 21V9l8-6 8 6v12M9 21v-6h6v6M9 9h6"/></svg>
+            Back to school
+          </button>
+          <select id="device-list" aria-label="Choose equipment"><option value="">All equipment</option></select>
+          <button id="room-zoom" aria-pressed="false">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="plus" d="M10 7v6"/></svg>
+            <span>Zoom in</span>
+          </button>
+        </div>
+        <div class="model">
+          <div class="school-plan" inert role="group" aria-label="School rooms" aria-describedby="tour-hint">
+            <div class="plan-frame"><canvas id="school-model" width="672" height="448" tabindex="0" role="img" aria-label="A campus with six labeled school buildings. Drag or use the arrow keys to rotate. Press space to pause or play."></canvas></div>
+          </div>
+          <div class="class-view" role="group" aria-label="Classroom equipment" inert>
+            <div class="class-photo">
+              <img data-room="classroom" data-src="assets/classroom.webp" width="1536" height="1024" alt="Science classroom with a Smartboard and student laptops.">
+              <img data-room="library" data-src="assets/library.webp" width="1536" height="1024" alt="Library with a circulation desk, self-checkout kiosk and shared reading devices." hidden>
+              <img data-room="gym" data-src="assets/gym.webp" width="1536" height="1024" alt="School gym with scoreboard, audio equipment and scoring table." hidden>
+              <img data-room="computer-lab" data-src="assets/computer-lab.webp" width="1536" height="1024" alt="Computer lab with desktop stations, a drawing tablet and a 3D printer." hidden>
+              <img data-room="front-office" data-src="assets/front-office.webp" width="1536" height="1024" alt="School office with visitor check-in tablet, copier and staff computers." hidden>
+              <img data-room="server-room" data-src="assets/server-room.webp" width="1536" height="1024" alt="Server racks with network switches, battery backup, storage and cooling." hidden>
+            </div>
+          </div>
+          <span id="room-wait" role="status">Loading school…</span>
+          <span id="equipment-tip" aria-hidden="true" hidden></span>
+        </div>
+        <div class="gesture">
+          <span><svg class="icon" aria-hidden="true" viewBox="0 0 28 28"><path d="M2 14h6m-3-3-3 3 3 3m15-3h6m-3-3 3 3-3 3M12 7v14m4-14v14"/></svg>Drag to rotate</span>
+          <button id="motion" aria-label="Pause motion"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+        </div>
+      </div>
+      <div class="room-panel">
+          <div id="case-banner" hidden><span id="room-count"></span><button type="button" id="case-exit" class="inline">Exit walkthrough</button></div>
+          <div id="room-info" aria-live="polite" aria-atomic="true">
+            <h2 id="room-name"></h2>
+            <p id="room-example"></p>
+            <ul id="room-services"></ul>
+          </div>
+          <div class="tour-actions"><button type="button" id="case-step" class="btn primary">Follow a support ticket</button>
+          <button class="btn primary"  id="room-contact">Discuss school IT</button></div>
+        </div>
+      </div>
+    </div>
+  </section><section class="closeout"><div class="wrap"><div><h2>Planning a district rollout?</h2><p>See what to tackle before devices reach the classroom.</p></div><a class="btn primary" href="education.html">Explore education</a></div></section></main><footer><div class="wrap"><div class="foot"><a href="index.html" class="brand" aria-label="DHE Computer Systems home"><img src="assets/dhe-white.png" width="400" height="88" alt="DHE"></a><div><b>Technology</b><a href="managed-it.html">Managed IT</a><a href="security.html">Cybersecurity & recovery</a><a href="cloud.html">Cloud & AI</a><a href="projects.html">IT projects</a><a href="procurement.html">Procurement</a></div><div><b>Industries</b><a href="business.html">Business</a><a href="education.html">Education</a><a href="government.html">Government</a><a aria-current="page" href="school.html">Interactive school</a></div>
+<div><b>Resources</b><a href="assessment.html">IT assessment</a><a href="partners.html">Manufacturers & contracts</a><a href="stories.html">Customer stories</a></div><div><b>DHE</b><a href="about.html">Our mission</a><a href="support.html">Client support</a><a href="contact.html">Get in touch</a><a href="https://myshop.dhecs.store/">DHE Store</a><a href="https://hubspot.dhecs.com/blog">Insights</a></div>
+<div><b>Contact</b><a href="tel:+13032906050">(303) 290-6050</a><a href="mailto:sales@dhecs.com">sales@dhecs.com</a></div></div>
+<div class="fine"><span>© 2026 DHE Computer Systems</span><a href="https://www.dhecs.com/privacy-policy/">Privacy policy</a><a href="https://www.dhecs.com/accessibility-statement/">Accessibility</a></div></div></footer></body></html>
